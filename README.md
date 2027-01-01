@@ -1,16 +1,17 @@
 # LocaFact Homebrew Tap (`applecore2002-sketch/homebrew-tools`)
 
-Zero-dependency, 100% offline local CLI compliance validators for US, EU, UK, Australian, and B2B SaaS engineering & accounting teams.
+Zero-dependency, 100% offline local CLI compliance & payment validators for US, EU, UK, Australian, and B2B SaaS engineering & finance teams.
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (5)
+## Available Formulae (6)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
-| **`us-irs-iris-1099-validator`** | `brew install applecore2002-sketch/tools/us-irs-iris-1099-validator` | https://1099.locafact.com/ | US IRS IRIS 1099-NEC / 1099-MISC Pub 5717 CSV hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row batch chunking |
+| **`us-nacha-ach-validator`** | `brew install applecore2002-sketch/tools/us-nacha-ach-validator` | https://ach.locafact.com/ | US 94-byte NACHA (`.ach`) generator & deep validator: ABA Mod-10, Entry Hash & 10-line blocking |
+| **`us-irs-iris-1099-validator`** | `brew install applecore2002-sketch/tools/us-irs-iris-1099-validator` | https://1099.locafact.com/ | US IRS IRIS 1099-NEC / 1099-MISC Pub 5717 CSV hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row chunking |
 | **`eu-uk-dac7-dpi-validator`** | `brew install applecore2002-sketch/tools/eu-uk-dac7-dpi-validator` | https://dac7.locafact.com/ | EU DAC7 & UK HMRC MRDPO OECD DPI-XML v1.0, UK UTR Mod-11, IBAN Mod-97, €2,000 / 30-tx exemption |
 | **`eu-bfsg-dsgvo-check`** | `brew install applecore2002-sketch/tools/eu-bfsg-dsgvo-check` | https://bfsg.locafact.com/ | German BFSG / EU EAA WCAG 2.2 AA contrast (exact unrounded precision) & DSGVO external CDN/Google Fonts leak audit |
 | **`sec-questionnaire-vault`** | `brew install applecore2002-sketch/tools/sec-questionnaire-vault` | https://secvault.locafact.com/ | Deterministic zero-hallucination SIG Lite / CAIQ security questionnaire matcher from local Markdown/JSON vault |
