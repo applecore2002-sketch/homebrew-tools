@@ -1,15 +1,16 @@
 # LocaFact Homebrew Tap (`applecore2002-sketch/homebrew-tools`)
 
-Zero-dependency, 100% offline local CLI compliance & payment validators for US, EU, UK, Australian, and B2B SaaS engineering & finance teams.
+Zero-dependency, 100% offline local CLI compliance, sustainability & payment validators for US, EU, UK, Australian, and B2B SaaS engineering & finance teams.
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (7)
+## Available Formulae (8)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`eu-eudr-geojson-validator`** | `brew install applecore2002-sketch/tools/eu-eudr-geojson-validator` | https://eudr.locafact.com/ | EU EUDR (Reg. 2023/1115) TRACES NT GeoJSON validator & auto-repair: >4 ha geodesic area, open rings, Z-strip, Lat/Lon swaps & self-intersections |
 | **`eu-sepa-pain001-v09-validator`** | `brew install applecore2002-sketch/tools/eu-sepa-pain001-v09-validator` | https://sepa.locafact.com/ | EU SEPA ISO 20022 `pain.001.001.09` structured `PstlAdr` XML builder & legacy `.03`/`<AdrLine>` auditor |
 | **`us-nacha-ach-validator`** | `brew install applecore2002-sketch/tools/us-nacha-ach-validator` | https://ach.locafact.com/ | US 94-byte NACHA (`.ach`) generator & deep validator: ABA Mod-10, Entry Hash & 10-line blocking |
 | **`us-irs-iris-1099-validator`** | `brew install applecore2002-sketch/tools/us-irs-iris-1099-validator` | https://1099.locafact.com/ | US IRS IRIS 1099-NEC / 1099-MISC Pub 5717 CSV hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row chunking |
