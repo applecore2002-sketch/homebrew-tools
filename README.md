@@ -6,10 +6,11 @@ Zero-dependency, 100% offline local CLI compliance, payroll, tax, sustainability
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (9)
+## Available Formulae (10)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`uk-hmrc-mtd-itsa-validator`** | `brew install applecore2002-sketch/tools/uk-hmrc-mtd-itsa-validator` | https://mtd.locafact.com/ | UK HMRC MTD for ITSA 2026-27 quarterly bridging CSV & SA103/SA105 validator, UK UTR Mod-11 & £30k/£50k/£90k watch |
 | **`us-ssa-efw2-w2-validator`** | `brew install applecore2002-sketch/tools/us-ssa-efw2-w2-validator` | https://efw2.locafact.com/ | US SSA Pub 42-007 512-byte EFW2 W-2 (`RA/RE/RW/RT/RF`), 2026 $184,500 OASDI cap, Excel SSN/ZIP traps |
 | **`eu-eudr-geojson-validator`** | `brew install applecore2002-sketch/tools/eu-eudr-geojson-validator` | https://eudr.locafact.com/ | EU EUDR (Reg. 2023/1115) TRACES NT GeoJSON validator & auto-repair: >4 ha geodesic area, open rings, Z-strip, Lat/Lon swaps |
 | **`eu-sepa-pain001-v09-validator`** | `brew install applecore2002-sketch/tools/eu-sepa-pain001-v09-validator` | https://sepa.locafact.com/ | EU SEPA ISO 20022 `pain.001.001.09` structured `PstlAdr` XML builder & legacy `.03`/`<AdrLine>` auditor |
