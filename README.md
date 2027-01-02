@@ -6,10 +6,11 @@ Zero-dependency, 100% offline local CLI security, compliance, payroll, tax, sust
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (17)
+## Available Formulae (18)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`us-irs-w9-tin-hygiene-validator`** | `brew install applecore2002-sketch/tools/us-irs-w9-tin-hygiene-validator` | https://w9.locafact.com/ | US IRS Form W-9 TIN hygiene: 82 official IRS EIN prefixes, Excel 8-digit SSN catch, SMLLC check & 24% Form 945 / CP2100 B-Notices |
 | **`eu-peppol-bis3-ubl-validator`** | `brew install applecore2002-sketch/tools/eu-peppol-bis3-ubl-validator` | https://peppol.locafact.com/ | Belgium & EU Peppol BIS 3.0 UBL 2.1: Belgian `0208` KBO/BCE Mod-97, 20+ EAS schemes, `R003` BuyerRef & `BR-CO-10/15` math |
 | **`mcp-skill-security-scanner`** | `brew install applecore2002-sketch/tools/mcp-skill-security-scanner` | https://mcpscan.locafact.com/ | Static OWASP MCP01–MCP06 & `SKILL.md` prompt injection, `curl|bash`, unpinned `npx` & SHA-256 rug-pull lockfiles |
 | **`pl-ksef-fa3-xml-validator`** | `brew install applecore2002-sketch/tools/pl-ksef-fa3-xml-validator` | https://ksef.locafact.com/ | Poland KSeF `FA(3)` XML (mandatory Jan 1, 2027): 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & `P_13/P_14/P_15` VAT math |
