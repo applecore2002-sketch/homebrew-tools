@@ -6,10 +6,11 @@ Zero-dependency, 100% offline local CLI compliance, payroll, tax, sustainability
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (12)
+## Available Formulae (13)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`us-suta-icesa-275-validator`** | `brew install applecore2002-sketch/tools/us-suta-icesa-275-validator` | https://icesa.locafact.com/ | US State SUTA NASWA/ICESA 275-byte fixed-width `A/B/E/S/T/F` wage files, Excel leading-zero SSNs & implied-cent S/T/F totals |
 | **`eu-ec-sales-list-zm-validator`** | `brew install applecore2002-sketch/tools/eu-ec-sales-list-zm-validator` | https://esl.locafact.com/ | EU EC Sales List & German BZSt ELSTER ZM CSV/XML: EU-27 VAT math checksums, domestic/non-EU exclusion & whole-EUR aggregation |
 | **`canada-cra-t4-xml-validator`** | `brew install applecore2002-sketch/tools/canada-cra-t4-xml-validator` | https://t4.locafact.com/ | Canada CRA T4 XML (`T619 + T4Slip + T4Summary`), SIN Luhn Mod-10 & 2026 CPP/CPP2/EI statutory caps |
 | **`uk-hmrc-mtd-itsa-validator`** | `brew install applecore2002-sketch/tools/uk-hmrc-mtd-itsa-validator` | https://mtd.locafact.com/ | UK HMRC MTD for ITSA 2026-27 quarterly bridging CSV & SA103/SA105 validator, UK UTR Mod-11 & £30k/£50k/£90k watch |
