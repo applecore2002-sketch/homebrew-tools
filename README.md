@@ -1,15 +1,16 @@
 # LocaFact Homebrew Tap (`applecore2002-sketch/homebrew-tools`)
 
-Zero-dependency, 100% offline local CLI security, compliance, payroll, tax, sustainability & payment validators for US, EU, UK, Polish, Canadian, Australian, and B2B SaaS engineering & finance teams.
+Zero-dependency, 100% offline local CLI security, compliance, payroll, tax, sustainability & payment validators for US, EU, Belgium, UK, Poland, Canadian, Australian, and B2B SaaS engineering & finance teams.
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (16)
+## Available Formulae (17)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`eu-peppol-bis3-ubl-validator`** | `brew install applecore2002-sketch/tools/eu-peppol-bis3-ubl-validator` | https://peppol.locafact.com/ | Belgium & EU Peppol BIS 3.0 UBL 2.1: Belgian `0208` KBO/BCE Mod-97, 20+ EAS schemes, `R003` BuyerRef & `BR-CO-10/15` math |
 | **`mcp-skill-security-scanner`** | `brew install applecore2002-sketch/tools/mcp-skill-security-scanner` | https://mcpscan.locafact.com/ | Static OWASP MCP01–MCP06 & `SKILL.md` prompt injection, `curl|bash`, unpinned `npx` & SHA-256 rug-pull lockfiles |
 | **`pl-ksef-fa3-xml-validator`** | `brew install applecore2002-sketch/tools/pl-ksef-fa3-xml-validator` | https://ksef.locafact.com/ | Poland KSeF `FA(3)` XML (mandatory Jan 1, 2027): 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & `P_13/P_14/P_15` VAT math |
 | **`au-ato-superstream-saff-validator`** | `brew install applecore2002-sketch/tools/au-ato-superstream-saff-validator` | https://superstream.locafact.com/ | Australia ATO SuperStream SAFF CSV: ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & FY 26-27 12.0% SG shortfall audit |
