@@ -6,10 +6,11 @@ Zero-dependency, 100% offline local CLI compliance, payroll, tax, sustainability
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (11)
+## Available Formulae (12)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`eu-ec-sales-list-zm-validator`** | `brew install applecore2002-sketch/tools/eu-ec-sales-list-zm-validator` | https://esl.locafact.com/ | EU EC Sales List & German BZSt ELSTER ZM CSV/XML: EU-27 VAT math checksums, domestic/non-EU exclusion & whole-EUR aggregation |
 | **`canada-cra-t4-xml-validator`** | `brew install applecore2002-sketch/tools/canada-cra-t4-xml-validator` | https://t4.locafact.com/ | Canada CRA T4 XML (`T619 + T4Slip + T4Summary`), SIN Luhn Mod-10 & 2026 CPP/CPP2/EI statutory caps |
 | **`uk-hmrc-mtd-itsa-validator`** | `brew install applecore2002-sketch/tools/uk-hmrc-mtd-itsa-validator` | https://mtd.locafact.com/ | UK HMRC MTD for ITSA 2026-27 quarterly bridging CSV & SA103/SA105 validator, UK UTR Mod-11 & £30k/£50k/£90k watch |
 | **`us-ssa-efw2-w2-validator`** | `brew install applecore2002-sketch/tools/us-ssa-efw2-w2-validator` | https://efw2.locafact.com/ | US SSA Pub 42-007 512-byte EFW2 W-2 (`RA/RE/RW/RT/RF`), 2026 $184,500 OASDI cap, Excel SSN/ZIP traps |
