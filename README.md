@@ -1,15 +1,16 @@
 # LocaFact Homebrew Tap (`applecore2002-sketch/homebrew-tools`)
 
-Zero-dependency, 100% offline local CLI compliance, payroll, tax, sustainability & payment validators for US, EU, UK, Canadian, Australian, and B2B SaaS engineering & finance teams.
+Zero-dependency, 100% offline local CLI compliance, payroll, tax, sustainability & payment validators for US, EU, UK, Polish, Canadian, Australian, and B2B SaaS engineering & finance teams.
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
 ```
 
-## Available Formulae (14)
+## Available Formulae (15)
 
 | Formula | Install Command | Official Web Tool (`*.locafact.com`) | What It Checks Offline |
 | --- | --- | --- | --- |
+| **`pl-ksef-fa3-xml-validator`** | `brew install applecore2002-sketch/tools/pl-ksef-fa3-xml-validator` | https://ksef.locafact.com/ | Poland KSeF `FA(3)` XML (mandatory Jan 1, 2027): 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & `P_13/P_14/P_15` VAT math |
 | **`au-ato-superstream-saff-validator`** | `brew install applecore2002-sketch/tools/au-ato-superstream-saff-validator` | https://superstream.locafact.com/ | Australia ATO SuperStream SAFF CSV: ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & FY 26-27 12.0% SG shortfall audit |
 | **`us-suta-icesa-275-validator`** | `brew install applecore2002-sketch/tools/us-suta-icesa-275-validator` | https://icesa.locafact.com/ | US State SUTA NASWA/ICESA 275-byte fixed-width `A/B/E/S/T/F` wage files, Excel leading-zero SSNs & implied-cent S/T/F totals |
 | **`eu-ec-sales-list-zm-validator`** | `brew install applecore2002-sketch/tools/eu-ec-sales-list-zm-validator` | https://esl.locafact.com/ | EU EC Sales List & German BZSt ELSTER ZM CSV/XML: EU-27 VAT math checksums, domestic/non-EU exclusion & whole-EUR aggregation |
